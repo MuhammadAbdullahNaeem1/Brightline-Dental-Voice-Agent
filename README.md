@@ -1,4 +1,4 @@
-# After-Hours Front Desk — AI Voice Receptionist
+# After-Hours Front Desk  AI Voice Receptionist
 
 A voice AI agent that answers a dental practice's phone once the office
 closes. It works out what the caller needs, checks a **real calendar**, books
