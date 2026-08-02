@@ -311,5 +311,3 @@ presigned URL from Vapi on each request — stored URLs expire, and a demo that
 still plays months later is worth the extra hop.
 
 
-https://github.com/user-attachments/assets/b96abacc-e5f8-4a89-9d2f-aa8a74945ec6
-
